@@ -1,0 +1,3 @@
+[submodule "castor"]
+	path = castor
+	url = https://github.com/getfloresta/castor.git
