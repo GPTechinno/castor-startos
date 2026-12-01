@@ -32,9 +32,9 @@ mainnet-only against the Bitcoin service of the same server.
 ## Image and Container Runtime
 
 The image is built from source by this package's `Dockerfile`, from the `castor` git submodule
-with the patches in `patches/` applied (see `patches/README.md`). It is x86_64 only and is not
-offered under emulation. It carries castor's two binaries, `bridge` and `bridge-hints`, and no
-entrypoint: each subcontainer runs an explicit command.
+with the patches in `patches/` applied, none at present (see `patches/README.md`). It is x86_64
+only and is not offered under emulation. It carries castor's two binaries, `bridge` and
+`bridge-hints`, and no entrypoint: each subcontainer runs an explicit command.
 
 | Subcontainer  | Runs                                                                                                     |
 | ------------- | -------------------------------------------------------------------------------------------------------- |
